@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Waving Header Banner -->
-<img src="https://vercel.app" width="100%" alt="Abhinesh Srivastava" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=120&section=footer" width="100%" alt="Abhinesh Srivastava" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/abhineshsrivastava01">
@@ -233,5 +232,4 @@ flowchart LR
 
 </div>
 
-<!-- Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=120&section=footer" width="100%" alt="Footer Banner" />
+

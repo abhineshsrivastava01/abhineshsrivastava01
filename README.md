@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Waving Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=120&section=footer" width="100%" alt="Abhinesh Srivastava" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=220&section=header&text=Abhinesh%20Srivastava&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&fontFamily=Outfit&animation=twinkling" width="100%" alt="Abhinesh Srivastava Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/abhineshsrivastava01">

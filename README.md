@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=220&section=header&text=Abhinesh%20Srivastava&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&fontFamily=Outfit&animation=twinkling" width="100%" alt="Abhinesh Srivastava Banner" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=220&section=header&text=Abhinesh%20Srivastava&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&fontFamily=Outfit&animation=twinkling" width="100%" alt="Abhinesh Srivastava Banner" />
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/abhineshsrivastava01">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=850&lines=DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Azure+Enterprise+Landing+Zone+%26+Terraform+Specialist;Zero-Trust+Security%2C+Hub-Spoke+Networking+%26+BCDR+Lead" alt="Role Typing SVG" />

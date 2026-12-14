@@ -3,11 +3,9 @@
 <p align="center">
   <img src="./banner.png" width="100%" alt="Abhinesh Srivastava"/>
 </p>
-
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=38&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&height=75&lines=Abhinesh+Srivastava;SENIOR+AZURE+DEVOPS+ENGINEER;AZURE+CLOUD+ENGINEER;CLOUD+INFRASTRUCTURE+SPECIALIST" alt="Animated Name"/>
+  <img src="./devops-animation.gif" width="100%" alt="DevOps Engineer Animation"/>
 </h1>
-
 <h3 align="center">
   Senior Azure DevOps Engineer | Azure Cloud Engineer
 </h3>
@@ -263,7 +261,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 # 📈 Professional Experience
 
 <p align="center">
-  <img src="https://img.shields.io/badge/12%2B-Years%20IT%20Experience-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/7%2B-Years%20IT%20Experience-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/9%2B-Years%20DevOps%20Experience-00A86B?style=for-the-badge"/>
 </p>
 
@@ -330,5 +328,6 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 <h3 align="center">
   🚀 Automating | Optimizing | Engineering Excellence
 </h3>
+
 
 

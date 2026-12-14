@@ -1,11 +1,8 @@
 <!-- =============== PROFILE HEADER =============== -->
 
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Abhinesh Srivastava"/>
+  <img src="./banner.jpeg" width="100%" alt="Abhinesh Srivastava"/>
 </p>
-<h1 align="center">
-  <img src="./devops-animation.gif" width="100%" alt="DevOps Engineer Animation"/>
-</h1>
 <h3 align="center">
   Senior Azure DevOps Engineer | Azure Cloud Engineer
 </h3>

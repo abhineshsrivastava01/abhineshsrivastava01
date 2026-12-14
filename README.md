@@ -8,8 +8,8 @@
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/12%2B%20Years-IT%20Experience-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/9%2B%20Years-DevOps%20Experience-00BFA6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/9%2B%20Years-IT%20Experience-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/7%2B%20Years-DevOps%20Experience-00BFA6?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Microsoft-Azure-512BD4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 

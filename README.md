@@ -1,69 +1,73 @@
+ <escape></escape>
+# README.md — Abhinesh Srivastava
+
 <!-- =============== PROFILE HEADER =============== -->
 
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Abhinesh Srivastava"/>
+  <img src="./devops-animation.gif" width="100%" alt="Abhinesh Srivastava - Azure DevOps Engineer"/>
 </p>
-<h1 align="center">
-  <img src="./devops-animation.gif" width="100%" alt="DevOps Engineer Animation"/>
-</h1>
-<h3 align="center">
-  Senior Azure DevOps Engineer | Azure Cloud Engineer
-</h3>
 
-<p align="center">
+<div align="center">
+
+<h1>⚡ ABHINESH SRIVASTAVA</h1>
+
+<h3>Senior Azure DevOps Engineer | Azure Cloud Engineer</h3>
+
+<p>
   <img src="https://img.shields.io/badge/12%2B%20Years-IT%20Experience-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/9%2B%20Years-DevOps%20Experience-00BFA6?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Microsoft-Azure-512BD4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/AZURE-LANDING%20ZONES-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ENTERPRISE-TERRAFORM-7B42BC?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/CI%2FCD-AUTOMATION-00A86B?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/CLOUD-SECURITY-E05D44?style=for-the-badge"/>
 </p>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/FINOPS-COST%20OPTIMIZATION-00A86B?style=flat-square"/>
   <img src="https://img.shields.io/badge/AZURE-GOVERNANCE-0078D4?style=flat-square"/>
   <img src="https://img.shields.io/badge/INFRASTRUCTURE-AS%20CODE-7B42BC?style=flat-square"/>
   <img src="https://img.shields.io/badge/CLOUD-HIGH%20AVAILABILITY-00A4EF?style=flat-square"/>
 </p>
 
-<p align="center">
+<p>
   <a href="mailto:abhineshsrivastav5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-
-%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href=" https://www.linkedin.com/in/abhinesh-srivastav-7a60b83b9/">
-  <img src="https://img.shields.io/badge/LinkedIn-Abhinesh%20Srivastav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>  </a>
+  <a href="https://www.linkedin.com/in/abhinesh-srivastav-7a60b83b9/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Abhinesh%20Srivastav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
 
-<p align="center">
-  <a href="#featured-expertise">Featured Expertise</a> •
-  <a href="#azure-cloud-architecture">Cloud Architecture</a> •
-  <a href="#infrastructure-as-code">Terraform</a> •
-  <a href="#cloud-security">Security</a> •
-  <a href="#finops--cost-optimization">FinOps</a> •
-  <a href="#technical-skills">Tech Stack</a>
-</p>
+</div>
 
 ---
 
-# 👩💻 About Me
+## 👨‍💻 About Me
 
-I am **Abhinesh Srivastava**, a Senior Azure DevOps Engineer and Azure Cloud Engineer with **8+ years of overall IT experience, including 5+ years of DevOps experience**.
+I am **Abhinesh Srivastava**, a Senior Azure DevOps Engineer and Azure Cloud Engineer with **12+ years of overall IT experience, including 9+ years of DevOps experience**.
 
 I specialize in designing, implementing, automating, securing, and optimizing enterprise Azure cloud infrastructure.
 
-My expertise includes Azure Landing Zones, Infrastructure as Code using Terraform, Azure DevOps CI/CD pipelines, cloud governance, identity and access management, network security, cost optimization, monitoring, and infrastructure reliability.
+My expertise includes:
+
+- Azure Landing Zones
+- Infrastructure as Code using Terraform
+- Azure DevOps CI/CD Pipelines
+- Cloud Governance
+- Identity and Access Management
+- Network Security
+- Cost Optimization
+- Monitoring and Infrastructure Reliability
 
 I focus on delivering secure, scalable, resilient, and cost-efficient cloud solutions while improving automation, operational efficiency, and governance.
 
 ---
 
-# 🚀 Featured Expertise
+## 🚀 Featured Expertise
 
 <table>
 <tr>
@@ -150,7 +154,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# ☁️ Azure Cloud Architecture
+## ☁️ Azure Cloud Architecture
 
 - Azure IaaS and PaaS infrastructure design and management.
 - Azure Landing Zone architecture and enterprise cloud foundation.
@@ -163,7 +167,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 🏗️ Infrastructure as Code
+## 🏗️ Infrastructure as Code
 
 - Terraform-based Azure infrastructure provisioning.
 - Reusable and modular Terraform architecture.
@@ -176,7 +180,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# ⚙️ Azure DevOps & CI/CD
+## ⚙️ Azure DevOps & CI/CD
 
 - Azure DevOps pipeline design and implementation.
 - YAML-based CI/CD pipeline automation.
@@ -189,7 +193,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 🔐 Cloud Security
+## 🔐 Cloud Security
 
 - Azure RBAC and least-privilege access management.
 - Managed Identity for secure service authentication.
@@ -202,7 +206,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 💰 FinOps & Cost Optimization
+## 💰 FinOps & Cost Optimization
 
 - Azure cloud cost visibility and monitoring.
 - Identification of underutilized resources.
@@ -215,7 +219,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 🌐 Azure Networking
+## 🌐 Azure Networking
 
 - Azure Virtual Network architecture.
 - Subnet design and network segmentation.
@@ -228,7 +232,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 📊 Monitoring & Operational Excellence
+## 📊 Monitoring & Operational Excellence
 
 - Azure Monitor.
 - Log Analytics Workspaces.
@@ -241,16 +245,18 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 💻 Technical Skills
+## 💻 Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,terraform,git,powershell,bash&theme=dark" alt="Technical Skills"/>
+  <img src="https://skillicons.dev/icons?i=azure,terraform,git,powershell,bash,docker,kubernetes,github,jenkins&theme=dark" alt="Technical Skills"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/Log%20Analytics-00A4EF?style=flat-square"/>
   <img src="https://img.shields.io/badge/Azure%20Policy-512BD4?style=flat-square"/>
@@ -258,10 +264,10 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 
 ---
 
-# 📈 Professional Experience
+## 📈 Professional Experience
 
 <p align="center">
-  <img src="https://img.shields.io/badge/7%2B-Years%20IT%20Experience-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/12%2B-Years%20IT%20Experience-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/9%2B-Years%20DevOps%20Experience-00A86B?style=for-the-badge"/>
 </p>
 
@@ -269,65 +275,4 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 |---|---|
 | Cloud Platform | Microsoft Azure |
 | Cloud Infrastructure | Azure IaaS / PaaS |
-| Architecture | Azure Landing Zones |
-| Infrastructure Automation | Terraform |
-| CI/CD | Azure DevOps |
-| Governance | Azure Policy, Management Groups |
-| Identity & Security | RBAC, Managed Identity, Key Vault |
-| Networking | VNet, NSG, Private Endpoints, Private DNS |
-| Monitoring | Azure Monitor, Log Analytics, Alerts |
-| Cost Management | Cost & Resource Optimization |
-| Reliability | High Availability |
-
----
-
-# 🎯 Engineering Principles
-
-- **Security First:** Secure access, identity management, and governance.
-- **Automation First:** Repeatable infrastructure and deployment workflows.
-- **Cost Awareness:** Efficient cloud resource utilization.
-- **Scalability:** Infrastructure designed for changing business needs.
-- **Reliability:** Monitoring, availability, and operational excellence.
-- **Governance:** Consistent and controlled cloud environments.
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-  <b>Interested in Azure Cloud, DevOps Engineering, Infrastructure Automation and Cloud Architecture?</b>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abhinesh-srivastav-7a60b83b9/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:abhineshsrivastav5@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abhinesh-srivastav-7a60b83b9/">
-    linkedin.com/in/ abhinesh-srivastav-7a60b83b9
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:abhineshsrivastav5@gmail.com">
-    abhineshsrivastav5@gmail.com
-  </a>
-</p>
-
----
-
-<h3 align="center">
-  ☁️ Designing Secure Cloud Infrastructure
-</h3>
-
-<h3 align="center">
-  🚀 Automating | Optimizing | Engineering Excellence
-</h3>
-
-
-
+| Architecture
